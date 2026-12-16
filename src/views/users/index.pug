@@ -1,0 +1,15 @@
+extends layout
+
+block title
+  | Користувачі
+
+block content
+  h1 Користувачі
+  if items.length
+    ul.card-list
+      each user in items
+        li.card
+          a(href=`/users/${user.id}`)= user.name
+          span.muted ID: #{user.id}
+  else
+    p.muted Користувачів поки немає.

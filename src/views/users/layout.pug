@@ -1,0 +1,15 @@
+doctype html
+html(lang="uk")
+  head
+    meta(charset="utf-8")
+    meta(name="viewport" content="width=device-width, initial-scale=1")
+    title
+      block title
+    link(rel="stylesheet" href="/styles.css")
+  body
+    header.site-header
+      nav
+        a(href="/users") Користувачі
+        a(href="/articles") Статті
+    main.container
+      block content

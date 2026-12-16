@@ -1,0 +1,15 @@
+<%- include('../partials/header', { title: 'Статті' }) %>
+<h1>Статті</h1>
+<% if (items.length) { %>
+  <ul class="card-list">
+    <% items.forEach((article) => { %>
+      <li class="card">
+        <a href="/articles/<%= article.id %>"><%= article.title %></a>
+        <span class="muted">ID: <%= article.id %></span>
+      </li>
+    <% }) %>
+  </ul>
+<% } else { %>
+  <p class="muted">Статей поки немає.</p>
+<% } %>
+<%- include('../partials/footer') %>

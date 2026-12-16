@@ -1,0 +1,12 @@
+<%- include('../partials/header', { title: item.title }) %>
+<a class="back" href="/articles">← До списку</a>
+<article class="card detail">
+  <h1><%= item.title %></h1>
+  <dl>
+    <dt>ID</dt>
+    <dd><%= item.id %></dd>
+    <dt>Назва</dt>
+    <dd><%= item.title %></dd>
+  </dl>
+</article>
+<%- include('../partials/footer') %>

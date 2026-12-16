@@ -1,0 +1,14 @@
+extends layout
+
+block title
+  | #{item.name}
+
+block content
+  a.back(href="/users") ← До списку
+  article.card.detail
+    h1= item.name
+    dl
+      dt ID
+      dd= item.id
+      dt Ім'я
+      dd= item.name
